@@ -30,3 +30,19 @@ All documentation and shared materials must be reviewed to ensure that client in
 **Ibrahim Yusuf**
 
 Data Analytics | Business Intelligence | Business Analysis | Data Visualization
+
+## 6. Power BI Dashboard Screenshots
+
+The following screenshots showcase the Power BI dashboard developed for the project.
+
+### Sales Performance Overview
+![Sales Performance Overview](images/WhatsApp%20Image%202026-12-06%20at%203.40.23%20PM.jpeg)
+
+### Product and Market Performance
+![Product and Market Performance](images/WhatsApp%20Image%202026-12-06%20at%203.40.23%20PM%20%281%29.jpeg)
+
+### Product Details
+![Product Details](images/WhatsApp%20Image%202026-12-06%20at%203.40.24%20PM%20%281%29.jpeg)
+
+### Website and Conversion Performance
+![Website and Conversion Performance](images/WhatsApp%20Image%202026-12-06%20at%203.40.24%20PM.jpeg)
